@@ -1,6 +1,10 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  outputFileTracingIncludes: {
+    "/api/cars": ["./data/cars.json"],
+    "/api/admin/cars": ["./data/cars.json"],
+  },
   images: {
     remotePatterns: [
       {

@@ -2,6 +2,8 @@ import { NextResponse } from "next/server";
 
 import { readCars } from "@/lib/car-store";
 
+export const dynamic = "force-dynamic";
+
 export async function GET() {
   try {
     const cars = await readCars();
