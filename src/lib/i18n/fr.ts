@@ -1,8 +1,20 @@
 export const fr = {
   meta: {
-    title: "MyRent | Location de voitures Tunisie",
+    title: "MyRent | Location de voitures en Tunisie",
+    titleTemplate: "%s | MyRent",
     description:
-      "Louez une voiture en Tunisie. Vérifiez la disponibilité, choisissez vos dates et réservez sur WhatsApp.",
+      "Location de voitures en Tunisie avec MyRent. Flotte économique, SUV et berlines. Vérifiez la disponibilité en ligne et réservez en quelques clics sur WhatsApp.",
+    ogTitle: "MyRent — Location de voitures en Tunisie",
+    ogDescription:
+      "Louez la bonne voiture aux dates qui vous conviennent. Disponibilité en temps réel et réservation instantanée sur WhatsApp.",
+    keywords: [
+      "location voiture Tunisie",
+      "louer une voiture Tunisie",
+      "location auto Tunis",
+      "MyRent",
+      "location voiture pas cher",
+      "réserver voiture WhatsApp",
+    ],
   },
   header: {
     tagline: "Location de voitures · Tunisie",
