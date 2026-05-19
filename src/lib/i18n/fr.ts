@@ -1,0 +1,156 @@
+export const fr = {
+  meta: {
+    title: "MyRent | Location de voitures Tunisie",
+    description:
+      "Louez une voiture en Tunisie. Vérifiez la disponibilité, choisissez vos dates et réservez sur WhatsApp.",
+  },
+  header: {
+    tagline: "Location de voitures · Tunisie",
+    cta: "Voir les voitures",
+  },
+  hero: {
+    badge: "Flotte premium · Réservation WhatsApp instantanée",
+    title: "Louez la bonne voiture,",
+    titleAccent: " aux dates qui vous conviennent.",
+    description:
+      "Parcourez notre flotte disponible, choisissez votre date de départ et le nombre de jours, puis envoyez votre demande directement sur WhatsApp.",
+    features: [
+      {
+        title: "Vérifier la disponibilité",
+        desc: "Voyez quelles voitures sont libres pour vos dates",
+      },
+      {
+        title: "Réserver en quelques secondes",
+        desc: "Choisissez les jours et envoyez via WhatsApp",
+      },
+      {
+        title: "Service de confiance",
+        desc: "Véhicules entretenus, tarifs clairs",
+      },
+    ],
+  },
+  fleet: {
+    title: "Notre flotte",
+    subtitle: "Vérifiez la disponibilité et réservez sur WhatsApp.",
+    startDate: "Date de début",
+    days: "Jours",
+    category: "Catégorie",
+    all: "Toutes",
+    day: "jour",
+    daysPlural: "jours",
+    availableCount: (available: number, total: number, days: number, date: string) =>
+      `${available} sur ${total} véhicules disponibles pour ${days} ${days > 1 ? "jours" : "jour"} à partir du ${date}`,
+    showAvailableOnly: "Disponibles uniquement",
+    showingAvailableOnly: "Affichage : disponibles",
+    emptyTitle: "Aucun véhicule ne correspond",
+    emptyDesc: "Essayez d'autres dates ou désactivez le filtre « disponibles ».",
+    reset: "Réinitialiser les filtres",
+    loading: "Chargement de la flotte…",
+    error: "Impossible de charger les véhicules.",
+  },
+  car: {
+    available: "Disponible",
+    unavailable: "Indisponible",
+    seats: "places",
+    perDay: "/ jour",
+    priceOnRequest: "Tarif sur demande",
+    book: "Réserver sur WhatsApp",
+    notAvailable: "Non disponible",
+  },
+  booking: {
+    title: (displayTitle: string) => `Réserver ${displayTitle}`,
+    description:
+      "Choisissez la date de début et la durée, puis envoyez votre demande sur WhatsApp.",
+    startDate: "Date de début",
+    selectDate: "Choisir une date",
+    days: "Nombre de jours",
+    name: "Votre nom (optionnel)",
+    namePlaceholder: "Ahmed",
+    phone: "Téléphone (optionnel)",
+    phonePlaceholder: "+216 XX XXX XXX",
+    total: "Total estimé",
+    availableMsg: "Ce véhicule est disponible pour les dates sélectionnées.",
+    unavailableMsg:
+      "Ce véhicule est déjà réservé pour une ou plusieurs de vos dates.",
+    whatsapp: "Envoyer la réservation sur WhatsApp",
+    decreaseDays: "Diminuer les jours",
+    increaseDays: "Augmenter les jours",
+  },
+  footer: {
+    description:
+      "Location de voitures de qualité en Tunisie. Réservez en ligne et confirmez sur WhatsApp.",
+    whatsapp: "Nous contacter sur WhatsApp",
+    rights: "Tous droits réservés.",
+  },
+  whatsapp: {
+    greeting: "Bonjour ! Je souhaite louer une voiture.",
+    car: "Véhicule",
+    start: "Début",
+    duration: "Durée",
+    total: "Total estimé",
+    name: "Nom",
+    phone: "Téléphone",
+    closing: "Merci de confirmer la disponibilité. Merci !",
+  },
+  admin: {
+    title: "Administration MyRent",
+    pinLabel: "Code PIN",
+    pinPlaceholder: "Entrez le code PIN",
+    login: "Se connecter",
+    logout: "Déconnexion",
+    wrongPin: "Code PIN incorrect",
+    dashboard: "Gestion de la flotte",
+    addCar: "Ajouter un véhicule",
+    editCar: "Modifier",
+    deleteCar: "Supprimer",
+    save: "Enregistrer",
+    cancel: "Annuler",
+    confirmDelete: "Supprimer ce véhicule ?",
+    saving: "Enregistrement…",
+    saveError: "Erreur lors de l'enregistrement. Réessayez.",
+    preview: "Aperçu",
+    sections: {
+      identity: "Identité du véhicule",
+      specs: "Caractéristiques",
+      pricing: "Tarif & photo",
+      availability: "Indisponibilités",
+    },
+    hints: {
+      image: "Collez un lien HTTPS (ex. Unsplash). L'aperçu se met à jour automatiquement.",
+      features: "Cliquez pour ajouter ou retirer un équipement.",
+      bookedDates: "Ajoutez les jours où ce véhicule n'est pas disponible à la location.",
+      price: "Prix affiché par jour sur le site.",
+    },
+    addDate: "Ajouter cette date",
+    noBookedDates: "Aucune date bloquée — véhicule libre tous les jours.",
+    customFeature: "Autre équipement",
+    customFeaturePlaceholder: "Ex. Siège bébé",
+    addFeature: "Ajouter",
+    decreaseSeats: "Moins de places",
+    increaseSeats: "Plus de places",
+    fields: {
+      title: "Titre affiché",
+      description: "Description courte",
+      name: "Modèle",
+      brand: "Marque",
+      category: "Catégorie",
+      seats: "Places",
+      transmission: "Boîte de vitesses",
+      fuel: "Carburant",
+      price: "Prix par jour",
+      image: "Photo du véhicule",
+      features: "Équipements",
+      bookedDates: "Dates indisponibles",
+    },
+  },
+} as const;
+
+export const CATEGORIES = [
+  "Economique",
+  "SUV",
+  "Luxe",
+  "Utilitaire",
+] as const;
+
+export const TRANSMISSIONS = ["Automatique", "Manuelle"] as const;
+export const FUELS = ["Essence", "Diesel", "Hybride"] as const;
